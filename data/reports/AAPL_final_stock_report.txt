@@ -1,0 +1,31 @@
+STOCK MARKET DATA ANALYZER
+FINAL STOCK ANALYSIS REPORT
+==================================================
+
+Stock Symbol: AAPL
+Start Date: 2025-07-22 04:00:00
+End Date: 2026-05-08 04:00:00
+Latest Close Price: 293.32
+Price Change: 79.57
+Price Change %: 37.23
+SMA 20: 273.21
+SMA 50: 262.8
+EMA 20: 274.94
+RSI: 68.94
+RSI Condition: Neutral
+MACD: 7.3006
+MACD Signal: 5.3114
+Average Daily Return %: 0.172
+Best Day Return %: 5.0907
+Worst Day Return %: -4.9982
+Cumulative Return %: 37.23
+Daily Volatility %: 1.4754
+Annualized Volatility %: 23.42
+Maximum Drawdown %: -13.8
+Risk Level: Medium Risk
+Trend: Strong Uptrend
+Final Signal: BUY
+Final Insight: The stock shows a positive technical setup based on moving averages and momentum indicators. The current trend is identified as Strong Uptrend. The RSI condition is Neutral. The overall risk level is Medium Risk. This report is generated for educational analysis only and should not be considered financial advice.
+
+==================================================
+Disclaimer: This report is for educational purposes only. It is not financial advice.

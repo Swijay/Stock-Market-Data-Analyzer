@@ -1,0 +1,26 @@
+STOCK MARKET DATA ANALYZER
+FINAL SUMMARY REPORT
+==================================================
+
+Stock Symbol: AAPL
+
+Start Date: 2022-04-18 04:00:00
+End Date: 2026-05-04 04:00:00
+First Close Price: 158.52
+Last Close Price: 293.32
+Price Change: 134.8
+Price Change %: 85.04
+Average Daily Return %: 0.354
+Best Day Return %: 13.3264
+Worst Day Return %: -13.5475
+Daily Volatility %: 3.8315
+Annualized Volatility %: 60.82
+Trend: Uptrend
+Highest Close Price: 293.32
+Highest Close Date: 2026-05-04 04:00:00
+Lowest Close Price: 127.57
+Lowest Close Date: 2023-01-02 05:00:00
+Final Insight: The stock is currently showing a Uptrend. During the selected period, the stock changed by 85.04%. The annualized volatility is 60.82%, which indicates High Risk. The stock has shown positive price movement during the selected period. This report is for educational analysis only and not financial advice.
+
+==================================================
+Disclaimer: This report is for educational purposes only. It is not financial advice.
